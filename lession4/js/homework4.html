@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<title></title>
+	</head>
+	<body bgcolor="#F7ECE7">
+		<!-- 表单标签 
+		1.表单域 form 声明表单的区域，所有相同的功能的表单都会放在一个表单域中
+		2.表单标签/表单控件 
+		(1).input 输入框，提交按钮，单选框，多选框 
+		type：
+            text:设置一个输入框
+			password：密码框
+			submit:提交按钮
+			radio:设置单选框
+			checkbox:设置多选框
+			number:设置数字框
+		placeholder：设置表单的提示信息
+		select：下拉列表标签(需要设置对应下拉列表选项option)
+		textarea：多行文本框
+		button:按钮标签
+		    fieldset：带特殊边框线的标签
+			legent：设置标题
+		3.提示信息 label -->
+		<form action="">
+			<center><strong><h1 style="color: #A61B29;">如实填写以下内容</h1></strong></center>
+			<center><h3 style="color: #A61B29;">姓名(必填)</h3></center>
+			<p align="center"><input type="text" " placeholder="请如实填写真实姓名"/><input type="submit" /></p>
+			<center><h3 style="color: #A61B29;">邮箱(必填)</h3></center>
+			<p align="center"><input type="email" placeholder="请填写邮箱""/> <input type="submit" /></p>
+            <center><h3 style="color: #A61B29;">在空闲时间你一般选择做什么？</h3></center>
+			<p align="center"><input type="checkbox" " /> 吃饭</p>
+            <p align="center"><input type="checkbox" "/> 睡觉</p>
+			<p align="center"><input type="radio" "/>学习</p>
+			<p align="center">
+			<p align="center"><font color="#A61B29">请填写你的出生日期</font><input type="date" /></p>
+			<p align="center">
+				<select name="" id="">
+			        <option value=""><font color="#A61B29">——请选择——</font></option>
+					<option value="">可口可乐</option>
+					<option value="">百事可乐</option>
+					<option value="">哇哈哈</option>
+					<option value="">旺仔</option>
+			    </select></p>
+				<center><h3 style="color: #A61B29;">请随便写点什么</h3></center>
+				<p align="center"><textarea cols="50" rows="10"></textarea></p>
+				<center><button style="margin-top: 66px;">完成提交</button></center>
+		</form>
+	</body>
+</html>
