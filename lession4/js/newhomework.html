@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<title></title>
+	</head>
+	<style>
+		ul{
+			display: flex;
+			list-style: none;
+			padding: 0;
+			margin: 0;
+			margin-left: 500px;
+			margin-top: 50px;
+		}
+		nav a{
+			text-decoration: none;
+			color: aliceblue;
+		}
+		li{
+			padding: 15px 25px;
+			background-color: black;
+		}
+		li:hover{
+			color: white;
+			transition: 0.3s;
+			background-color: orange;
+		}
+		nav{
+			width: 1500px;
+			height: 100px;
+		}
+		a{
+			display: block;
+		}
+		.banner{
+			width: 100%;
+			height: 500px;
+			background-image: url(../img/神龙.png);
+			background-repeat: no-repeat;
+			background-color: gold;
+			background-position: center;
+			background-size: 500px;
+
+		}
+		.card{
+			width: 200px;
+			height: 200px;
+
+			background-image: url(../img/海鸥.jpg);
+			background-repeat: no-repeat;
+			background-position: center;
+			background-size: 200px;
+			background-color: #ADDBE9;
+		}
+		.card:hover{
+			background-image: url(../img/海边岩石上的白鸥.png);
+			transition: 0.3s;
+		}
+		#new{
+			display: flex;
+			justify-content: center;
+		}
+	</style>
+	<body>
+		<a href="../index.html" style="color: #A61B29; text-decoration: none;">←点我返回首页</a>
+		<!-- 
+		 复合选择器：将多个基础选择器组合在一起
+		 （1）.后代选择器:通过某个外层标签，选择他里面包含的所有同标签名，同类名的标签
+		 格式：选择器1 选择器2{我有一根香蕉我有一根香蕉我有一根香蕉}
+		 （2）.子代选择器：通过某个外层标签，去选择它里面的第一层嵌套标签
+		 格式：选择器1 > 选择器2{我有一根香蕉我有一根香蕉我有一根香蕉}
+		 (3).并集选择器：将多个标签同时选中，然后设置相同的样式
+		 格式：选择器1,选择器2,选择器3.....
+		 (4).伪类选择器：hover：当鼠标移动到某个标签时，要修改的样式
+		 格式：选择器:hover{要修改的样式}
+		 -->
+         <nav>
+		    <ul>
+				<li><a href="">黄瓜</a></li>
+				<li><a href="">香菜</a></li>
+				<li><a href="">青椒</a></li>
+				<li><a href="">番茄</a></li>
+				<li><a href="">生菜</a></li>
+		    </ul>
+		 </nav>
+		 <div class="banner">
+			 
+		 </div>
+		 <div id="new">
+			 <div class="card"></div>
+		     <div class="card"></div>
+		     <div class="card"></div>
+		 </div>
+	</body>
+</html>
